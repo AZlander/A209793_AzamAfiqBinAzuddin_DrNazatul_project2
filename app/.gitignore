@@ -1,0 +1,26 @@
+# Gradle build output
+/build
+/app/build
+.gradle
+
+# Android Studio / IntelliJ
+/.idea/
+*.iml
+
+# Local SDK + secrets (must never be pushed)
+local.properties
+
+# Firebase config — contains project IDs / API keys for the Android client.
+# Lecturers usually want to see this so they can run your app; if you're not sure,
+# leave it tracked. If you want it private, uncomment this line.
+# /app/google-services.json
+
+# Captures, logs, caches
+/captures
+.externalNativeBuild
+.cxx
+*.log
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
